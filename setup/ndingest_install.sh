@@ -11,4 +11,3 @@ sudo gem install fake_sqs
 cd /data/scratch/
 wget http://dynamodb-local.s3-website-us-west-2.amazonaws.com/dynamodb_local_latest.tar.gz
 tar -xvzf dynamodb_local_latest.tar.gz
-
